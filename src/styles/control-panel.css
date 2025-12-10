@@ -1,0 +1,214 @@
+/* UI Overlay Container */
+.ui-overlay-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Header Section */
+.ui-header-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  pointer-events: auto;
+}
+
+.ui-header-background {
+  background: linear-gradient(to bottom, #0a0e27, #0a0e27, transparent);
+  padding: 2rem;
+}
+
+.ui-header-content {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.ui-title-main {
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 700;
+  background: linear-gradient(to right, #60a5fa, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+
+.ui-subtitle-description {
+  color: #9ca3af;
+  font-size: 1.125rem;
+}
+
+/* Control Panel Section */
+.ui-control-panel-wrapper {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  pointer-events: auto;
+}
+
+.ui-stats-panel-wrapper {
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  pointer-events: auto;
+}
+
+.ui-info-toggle-wrapper {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  pointer-events: auto;
+}
+
+.ui-footer-info-wrapper {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: auto;
+}
+
+/* Panel Card Base */
+.ui-panel-card {
+  background-color: rgba(10, 14, 39, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.ui-panel-card--compact {
+  padding: 1.25rem 1.5rem;
+  max-width: 32rem;
+  text-align: center;
+}
+
+/* Panel Title */
+.ui-panel-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Indicator Dot */
+.ui-indicator-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: #a855f7;
+  border-radius: 9999px;
+}
+
+.ui-indicator-dot--blue {
+  background-color: #3b82f6;
+}
+
+/* Control List */
+.ui-control-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #d1d5db;
+}
+
+.ui-list-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ui-list-bullet {
+  color: #a855f7;
+}
+
+.ui-keyboard-key {
+  color: #60a5fa;
+  font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;
+}
+
+/* Stats Grid */
+.ui-stats-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.ui-stat-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.ui-stat-label {
+  color: #9ca3af;
+}
+
+.ui-stat-value {
+  font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;
+  font-weight: 700;
+}
+
+.ui-stat-value--blue {
+  color: #60a5fa;
+}
+
+.ui-stat-value--purple {
+  color: #a855f7;
+}
+
+.ui-stat-value--pink {
+  color: #ec4899;
+}
+
+/* Button Styles */
+.ui-button-icon-toggle {
+  background-color: rgba(10, 14, 39, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  transition: border-color 0.2s;
+  cursor: pointer;
+}
+
+.ui-button-icon-toggle:hover {
+  border-color: #a855f7;
+}
+
+.ui-icon-info {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #a855f7;
+}
+
+/* Tech Badge */
+.ui-footer-text {
+  font-size: 0.875rem;
+  color: #d1d5db;
+}
+
+.ui-tech-badge {
+  font-weight: 700;
+}
+
+.ui-tech-badge--threejs {
+  color: #60a5fa;
+}
+
+.ui-tech-badge--react {
+  color: #a855f7;
+}
+
+.ui-tech-badge--tailwind {
+  color: #ec4899;
+}
+
